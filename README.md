@@ -10,7 +10,12 @@ extended Euclidean algorithm — no `cryptography` or `pycryptodome` libraries u
 > encryption, use a vetted library like `cryptography` (Python) or `libsodium`.
 
 ---
+## Output
 
+<img width="1789" height="916" alt="image" src="https://github.com/user-attachments/assets/cea2eb15-d450-471d-9b50-66eaa42b5ab7" />
+<img width="1793" height="247" alt="image" src="https://github.com/user-attachments/assets/abc2659f-ae39-4d0f-92a5-85c891d758e5" />
+
+---
 ## How it works
 
 ### 1. Key generation
